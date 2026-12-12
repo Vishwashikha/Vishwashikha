@@ -156,18 +156,17 @@ A supervised machine learning project that classifies Iris flower species using 
 
 ---
 
+
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, recruiters and professionals to learn, collaborate and explore opportunities.
-
-<p>
-  <a href="https://github.com/Vishwashikha">
+<p align="left">
+  <a href="https://github.com/Vishwashikha" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your LinkedIn profile URL here -->
-  <!-- <a href="https://www.linkedin.com/in/vishwashikha-patel-752606354/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a> -->
+
+  <a href="https://www.linkedin.com/in/vishwashikha-patel-752606354/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
