@@ -25,12 +25,13 @@
 
 ## 👩‍💻 About Me
 
-I'm an MCA graduate interested in building practical software solutions and data-driven applications.
+I'm an MCA student passionate about **Data Science and Data Analytics**, with a strong interest in exploring data, uncovering patterns, and transforming raw information into meaningful insights.
 
-I enjoy working with Python, SQL, data analysis and machine learning to solve real-world problems through technology.
+I enjoy using Python, SQL, and data visualization techniques to solve problems and support data-driven decision-making.
 
-- 🎓 MCA Graduate
-- 🐍 Interested in Python Development and Data Analytics
+
+- 🎓 MCA student with a foundation in Computer Science
+- 🐍 Interested in  Data Science, Data Analytics and Python Development. 
 - 📊 Exploring data cleaning, EDA, visualization and business intelligence
 - 🤖 Building Machine Learning and Computer Vision projects
 - 🗄️ Working with SQL, SQLite and relational databases
@@ -39,58 +40,101 @@ I enjoy working with Python, SQL, data analysis and machine learning to solve re
 
 ---
 
-## 🚀 Currently Building
 
-### 🛒 Smart Retail Inventory Intelligence
+# 🏆 Featured Projects
 
-An end-to-end retail analytics project focused on understanding inventory performance and identifying potential stockout situations.
+## 📦 Smart Retail Inventory Intelligence
 
-**Project Focus:**
-- Data cleaning and validation using Python
-- Exploratory Data Analysis
-- SQL-based business analysis
-- Inventory and sales performance analysis
-- Stockout prevention insights
-- Interactive Power BI dashboards
+An end-to-end retail analytics solution designed to **analyze inventory performance, identify stock-out risks, understand sales patterns, and support data-driven inventory decisions**.
 
-**Tech Stack:** Python • Pandas • SQL • SQLite • Power BI
+### Highlights
+
+- 📦 Inventory movement and stock analysis
+- ⚠️ Stock-out risk identification
+- 📊 Product and store performance analysis
+- 📈 Sales and revenue trend analysis
+- 🔍 Data cleaning and validation
+- 🗄️ SQL-based business analysis
+- 📊 Interactive Power BI dashboards
+
+**Tech:** `Python` `Pandas` `SQL` `SQLite` `Power BI`
+
+🔗 [View Project](https://github.com/Vishwashikha/Smart-Retail-Inventory-Intelligence)
 
 ---
 
-## 💼 Featured Projects
+## 👁️ VisionOps AI – Construction Site Safety Monitoring
 
-### 🛒 Smart Retail Inventory Intelligence
-**Python | SQL | SQLite | Power BI**
+An AI-powered computer vision solution designed to **monitor construction site safety, detect workers and PPE violations, and identify registered workers**.
 
-An ongoing project focused on retail inventory analysis, sales performance and stockout prevention using data-driven insights.
+### Highlights
 
-### 👁️ VisionOps AI
-**Python | YOLOv8 | OpenCV | Streamlit**
+- 👷 Worker detection using YOLOv8
+- 🦺 PPE and safety violation detection
+- 🧠 Face recognition for worker identification
+- 🎯 Object tracking across video frames
+- 🗄️ SQLite-based worker and violation records
+- 📊 Real-time safety monitoring interface
 
-An AI-powered construction site safety monitoring system that detects workers, safety equipment and potential safety violations using computer vision.
+**Tech:** `Python` `YOLOv8` `OpenCV` `Computer Vision` `Streamlit` `SQLite`
 
 🔗 [View Project](https://github.com/Vishwashikha/VisionOps-AI)
 
-### 🌿 Potato Disease Detection Using CNN
-**Python | TensorFlow | CNN | OpenCV | Streamlit**
+---
 
-A deep learning application that classifies potato leaf images into Early Blight, Late Blight and Healthy categories.
+## 🌿 Potato Disease Detection Using CNN
+
+A deep learning application designed to **classify potato leaf images and identify plant diseases using Convolutional Neural Networks**.
+
+### Highlights
+
+- 🌱 Potato leaf image classification
+- 🦠 Early Blight detection
+- 🍂 Late Blight detection
+- ✅ Healthy leaf identification
+- 🧠 CNN-based image classification
+- 💻 Interactive prediction interface
+
+**Tech:** `Python` `TensorFlow` `Keras` `CNN` `OpenCV` `Streamlit`
 
 🔗 [View Project](https://github.com/Vishwashikha/Potato-Disease-Detection-CNN)
 
-### 📊 Job Market Skill Analyzer
-**Python | Pandas | Matplotlib | Jupyter Notebook**
+---
 
-A data analysis project that explores data science job postings to identify in-demand skills, job roles and employment trends.
+## 📊 Job Market Skill Analyzer
+
+A data analysis solution designed to **explore job market trends, identify in-demand technical skills, and understand industry requirements through job posting data**.
+
+### Highlights
+
+- 💼 Job market trend analysis
+- 🔍 In-demand skill identification
+- 📊 Job role distribution analysis
+- 📈 Data exploration and visualization
+- 🧹 Data cleaning and preprocessing
+- 💡 Insights into industry skill requirements
+
+**Tech:** `Python` `Pandas` `NumPy` `Matplotlib`
 
 🔗 [View Project](https://github.com/Vishwashikha/job-market--skill-analyzer)
 
-### 🌸 Iris Flower Classification
-**Python | Scikit-learn | Machine Learning**
 
-A supervised machine learning project that classifies Iris flower species using machine learning algorithms.
+---
 
-🔗 [View Project](https://github.com/Vishwashikha/CodeAlpha_Iris_Classification)
+## 👥 HR Candidate Tracker
+
+A project focused on **organizing and tracking candidate information to support recruitment-related data management**.
+
+### Highlights
+
+- 👥 Candidate information management
+- 📋 Candidate record tracking
+- 🗂️ Structured data organization
+
+**Tech:** `Python` `SQLite`
+
+🔗 [View Project](https://github.com/Vishwashikha)
+
 
 ---
 
